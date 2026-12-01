@@ -1,0 +1,1773 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vanishree B S - Information Science Engineering student, Software Developer Trainee and technology enthusiast.">
+<title>Vanishree B S | Personal Portfolio</title>
+
+<style>
+
+:root{
+--navy:#101e30;
+--navy2:#192e45;
+--gold:#d6b783;
+--cream:#f7f6f2;
+--white:#ffffff;
+--ink:#203044;
+--muted:#667587;
+--line:#e1e5e9;
+--green:#267451;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+margin:0;
+background:var(--cream);
+color:var(--ink);
+font:15px/1.7 system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+
+h1,h2,h3,p{margin:0}
+a{text-decoration:none;color:inherit}
+button{font:inherit;cursor:pointer}
+svg{display:block}
+section{scroll-margin-top:100px}
+
+a:focus-visible,button:focus-visible{
+outline:3px solid var(--gold);
+outline-offset:4px;
+}
+
+.wrap{
+max-width:1200px;
+padding:0 30px;
+margin:auto;
+}
+
+header{
+background:var(--navy);
+color:white;
+position:sticky;
+top:0;
+z-index:20;
+border-bottom:1px solid #ffffff16;
+}
+
+.nav{
+display:flex;
+align-items:center;
+justify-content:space-between;
+min-height:76px;
+gap:20px;
+}
+
+.brand{
+font:700 30px Georgia,serif;
+letter-spacing:2px;
+}
+
+.brand span{color:var(--gold)}
+
+.navlinks{
+display:flex;
+gap:24px;
+align-items:center;
+flex-wrap:wrap;
+font-size:13px;
+color:#d0dce9;
+font-weight:600;
+}
+
+.navlinks a:hover{color:var(--gold)}
+
+.hero{
+background:
+radial-gradient(ellipse at 80% 35%,#30475e 0%,transparent 45%),
+var(--navy);
+color:white;
+position:relative;
+overflow:hidden;
+}
+
+.hero-grid{
+display:grid;
+grid-template-columns:1.3fr 1fr;
+gap:45px;
+align-items:center;
+padding-top:85px;
+padding-bottom:90px;
+position:relative;
+}
+
+.eyebrow{
+font-size:11px;
+letter-spacing:2.5px;
+font-weight:750;
+text-transform:uppercase;
+color:#96713d;
+}
+
+.hero .eyebrow{color:var(--gold)}
+
+.hero h1{
+font:500 clamp(43px,6vw,79px)/1.08 Georgia,serif;
+letter-spacing:-2px;
+margin:20px 0;
+}
+
+.hero h1 span{color:var(--gold)}
+
+.role{
+font-size:23px;
+color:#d1deeb;
+margin-bottom:18px;
+}
+
+.hero p{
+max-width:580px;
+color:#b9c9d9;
+font-size:16px;
+}
+
+.signature{
+font:italic 21px Georgia,serif;
+color:#dfc69f;
+margin-top:24px;
+}
+
+.actions{
+display:flex;
+gap:12px;
+flex-wrap:wrap;
+margin-top:28px;
+}
+
+.btn{
+display:inline-flex;
+align-items:center;
+justify-content:center;
+gap:8px;
+padding:12px 20px;
+border:1px solid var(--navy);
+border-radius:7px;
+background:var(--navy);
+color:white;
+font-size:13px;
+font-weight:700;
+transition:.2s;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+box-shadow:0 8px 20px #0002;
+}
+
+.gold{
+background:var(--gold);
+color:var(--navy);
+border-color:var(--gold);
+}
+
+.outline{
+background:transparent;
+color:white;
+border-color:#718396;
+}
+
+.light{
+background:white;
+color:var(--navy);
+border-color:var(--line);
+}
+
+.availability{
+display:flex;
+align-items:center;
+gap:9px;
+margin-top:25px;
+color:#bfd0df;
+font-size:12px;
+}
+
+.dot{
+display:inline-block;
+width:8px;
+height:8px;
+border-radius:50%;
+background:#85d4af;
+box-shadow:0 0 0 5px #85d4af15;
+animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+50%{box-shadow:0 0 0 9px #85d4af05}
+}
+
+.avatar-stage{
+position:relative;
+max-width:430px;
+width:100%;
+margin:auto;
+aspect-ratio:1/1.1;
+display:grid;
+place-items:center;
+}
+
+.avatar{
+width:78%;
+z-index:2;
+position:relative;
+animation:float 5s ease-in-out infinite;
+filter:drop-shadow(0 20px 30px #0004);
+}
+
+@keyframes float{
+0%,100%{transform:translateY(0)}
+50%{transform:translateY(-12px)}
+}
+
+.orbit{
+position:absolute;
+width:95%;
+aspect-ratio:1;
+border:1px solid #d6b78345;
+border-radius:50%;
+animation:rotate 28s linear infinite;
+}
+
+.orbit:before{
+content:'';
+width:9px;
+height:9px;
+border-radius:50%;
+background:var(--gold);
+position:absolute;
+left:14%;
+top:12%;
+box-shadow:0 0 14px var(--gold);
+}
+
+.orbit.second{
+width:110%;
+border-style:dashed;
+border-color:#ffffff16;
+animation-direction:reverse;
+}
+
+@keyframes rotate{
+to{transform:rotate(360deg)}
+}
+
+.float-tag{
+position:absolute;
+z-index:3;
+padding:10px 16px;
+background:#ffffff;
+color:var(--navy);
+border-radius:8px;
+font-size:12px;
+font-weight:700;
+box-shadow:0 10px 25px #0002;
+animation:float 6s ease-in-out infinite;
+}
+
+.tag1{left:-5px;top:22%}
+.tag2{right:-5px;top:60%;animation-delay:1s}
+.tag3{left:4%;bottom:5%;animation-delay:2s}
+
+.overview{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+background:white;
+border:1px solid var(--line);
+border-radius:12px;
+margin-top:-26px;
+position:relative;
+z-index:4;
+box-shadow:0 12px 35px #101e300c;
+}
+
+.overview-item{
+padding:24px;
+text-align:center;
+}
+
+.overview-item+.overview-item{
+border-left:1px solid var(--line);
+}
+
+.overview-item strong{
+display:block;
+font:500 25px Georgia,serif;
+color:var(--navy);
+margin-bottom:6px;
+}
+
+.overview-item small{
+color:var(--muted);
+font-size:12px;
+}
+
+.section{
+padding-top:70px;
+}
+
+.section-head{
+margin-bottom:25px;
+}
+
+.section-head h2{
+font:500 clamp(30px,4vw,41px) Georgia,serif;
+letter-spacing:-1px;
+color:var(--navy);
+margin:9px 0;
+}
+
+.section-head p{
+color:var(--muted);
+max-width:680px;
+}
+
+.about-grid{
+display:grid;
+grid-template-columns:1.5fr 1fr;
+gap:18px;
+}
+
+.panel{
+background:white;
+border:1px solid var(--line);
+border-radius:10px;
+padding:26px;
+}
+
+.panel h3{
+color:var(--navy);
+font-size:20px;
+margin-bottom:14px;
+}
+
+.panel p{
+color:var(--muted);
+margin-bottom:12px;
+}
+
+.info{
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:12px;
+padding:12px 0;
+border-bottom:1px solid var(--line);
+font-size:13px;
+}
+
+.info:last-child{border-bottom:0}
+.info span{color:var(--muted)}
+.info b{text-align:right}
+
+.experience{
+background:white;
+border:1px solid var(--line);
+border-left:4px solid var(--gold);
+border-radius:10px;
+padding:28px;
+}
+
+.exp-header{
+display:flex;
+align-items:center;
+gap:16px;
+flex-wrap:wrap;
+margin-bottom:18px;
+}
+
+.company-logo{
+height:58px;
+width:58px;
+display:grid;
+place-items:center;
+border-radius:9px;
+background:#f5e8cb;
+color:var(--navy);
+font-weight:850;
+}
+
+.exp-header h3{
+font-size:22px;
+color:var(--navy);
+}
+
+.exp-header p{color:var(--muted)}
+
+.current{
+margin-left:auto;
+color:var(--green);
+background:#e6f3eb;
+border-radius:5px;
+padding:6px 12px;
+font-size:11px;
+font-weight:750;
+}
+
+.experience ul{
+padding-left:20px;
+color:var(--muted);
+}
+
+.experience li{margin-bottom:8px}
+
+.filters{
+display:flex;
+flex-wrap:wrap;
+gap:9px;
+margin-bottom:23px;
+}
+
+.filter{
+border:1px solid var(--line);
+background:white;
+color:var(--muted);
+border-radius:6px;
+padding:9px 16px;
+font-weight:650;
+font-size:13px;
+}
+
+.filter.active{
+background:var(--navy);
+border-color:var(--navy);
+color:white;
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(3,minmax(0,1fr));
+gap:20px;
+}
+
+.project{
+background:white;
+border:1px solid var(--line);
+border-radius:12px;
+overflow:hidden;
+display:flex;
+flex-direction:column;
+transition:.25s;
+}
+
+.project:hover{
+transform:translateY(-6px);
+box-shadow:0 16px 35px #101e3012;
+}
+
+.project-cover{
+height:155px;
+position:relative;
+display:grid;
+place-items:center;
+overflow:hidden;
+}
+
+.project-cover:before{
+content:'';
+position:absolute;
+width:210px;
+height:210px;
+border:1px solid #ffffff25;
+border-radius:50%;
+right:-50px;
+top:-60px;
+}
+
+.project-cover:after{
+content:'';
+position:absolute;
+width:150px;
+height:150px;
+border:1px solid #ffffff18;
+border-radius:50%;
+left:-50px;
+bottom:-50px;
+}
+
+.project-cover svg{
+width:73px;
+height:73px;
+stroke:white;
+fill:none;
+stroke-width:1.5;
+transition:.3s;
+}
+
+.project:hover .project-cover svg{
+transform:scale(1.12);
+}
+
+.status{
+position:absolute;
+top:12px;
+right:12px;
+color:#285d43;
+background:#f1fff6;
+font-size:10px;
+padding:4px 8px;
+border-radius:4px;
+font-weight:800;
+}
+
+.project-body{
+padding:21px;
+display:flex;
+flex-direction:column;
+flex:1;
+}
+
+.category{
+font-size:10px;
+font-weight:800;
+letter-spacing:1.4px;
+color:#96713d;
+text-transform:uppercase;
+}
+
+.project h3{
+font-size:22px;
+margin:6px 0;
+color:var(--navy);
+}
+
+.project p{
+font-size:13px;
+color:var(--muted);
+margin-bottom:16px;
+}
+
+.tags{
+display:flex;
+gap:6px;
+flex-wrap:wrap;
+margin-bottom:17px;
+}
+
+.tag{
+background:#edf1f5;
+color:#435b72;
+padding:5px 9px;
+border-radius:4px;
+font-size:11px;
+font-weight:650;
+}
+
+.project-links{
+display:flex;
+gap:8px;
+flex-wrap:wrap;
+margin-top:auto;
+}
+
+.project-links .btn{
+font-size:12px;
+padding:9px 13px;
+}
+
+.skills-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:18px;
+}
+
+.skill{
+background:white;
+border:1px solid var(--line);
+padding:24px;
+border-radius:10px;
+}
+
+.skill h3{
+font-size:17px;
+color:var(--navy);
+margin-bottom:16px;
+}
+
+.skill .tag{
+font-size:12px;
+padding:7px 11px;
+}
+
+.skill .tags{margin:0}
+
+.journey{
+border-left:2px solid #d0b88f;
+padding-left:26px;
+margin-left:8px;
+}
+
+.journey-item{
+position:relative;
+padding-bottom:27px;
+}
+
+.journey-item:before{
+content:'';
+position:absolute;
+left:-33px;
+top:8px;
+width:12px;
+height:12px;
+background:var(--gold);
+border:3px solid var(--cream);
+border-radius:50%;
+}
+
+.journey-item small{
+color:#96713d;
+font-weight:700;
+}
+
+.journey-item h3{
+font-size:20px;
+margin:5px 0;
+}
+
+.journey-item p{
+color:var(--muted);
+font-size:14px;
+}
+
+.learning{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:16px;
+}
+
+.learning article{
+background:#edf1f5;
+border:1px solid var(--line);
+padding:23px;
+border-radius:9px;
+}
+
+.learning h3{
+font-size:16px;
+color:var(--navy);
+margin-bottom:8px;
+}
+
+.learning p{
+font-size:13px;
+color:var(--muted);
+}
+
+.contact{
+background:var(--navy);
+border-radius:13px;
+color:white;
+margin-top:65px;
+margin-bottom:45px;
+padding:42px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:25px;
+}
+
+.contact h2{
+font:500 36px Georgia,serif;
+margin-bottom:12px;
+}
+
+.contact p{
+color:#bacbdc;
+max-width:650px;
+}
+
+footer{
+padding:23px 0;
+border-top:1px solid var(--line);
+color:var(--muted);
+font-size:12px;
+}
+
+footer .wrap{
+display:flex;
+justify-content:space-between;
+gap:12px;
+flex-wrap:wrap;
+}
+
+.reveal{
+animation:appear .85s ease both;
+}
+
+@keyframes appear{
+from{opacity:0;transform:translateY(15px)}
+to{opacity:1;transform:translateY(0)}
+}
+
+@media(max-width:900px){
+.projects{grid-template-columns:repeat(2,1fr)}
+.skills-grid{grid-template-columns:repeat(2,1fr)}
+.hero-grid{gap:25px}
+}
+
+@media(max-width:650px){
+.wrap{padding-left:18px;padding-right:18px}
+
+.nav{
+padding:12px 0;
+flex-wrap:wrap;
+gap:7px;
+}
+
+.navlinks{gap:12px;font-size:11px}
+
+.hero-grid{
+grid-template-columns:1fr;
+padding-top:35px;
+padding-bottom:50px;
+}
+
+.hero h1{font-size:48px}
+.role{font-size:19px}
+.hero p{font-size:14px}
+
+.avatar-stage{max-width:280px}
+.float-tag{font-size:10px;padding:7px 10px}
+
+.overview-item{padding:14px 6px}
+.overview-item strong{font-size:17px}
+.overview-item small{font-size:10px}
+
+.section{padding-top:45px}
+
+.about-grid,.projects,.skills-grid,.learning{
+grid-template-columns:1fr;
+}
+
+.panel,.experience{padding:20px}
+.current{margin-left:0}
+.contact{display:block;padding:25px}
+.contact .btn{margin-top:20px}
+.contact h2{font-size:29px}
+}
+
+@media(prefers-reduced-motion:reduce){
+*,*:before,*:after{
+animation:none!important;
+transition:none!important;
+scroll-behavior:auto!important;
+}
+}
+
+</style>
+</head>
+<body>
+
+<header>
+<div class="wrap nav">
+
+<a class="brand" href="#home">VB<span>.</span></a>
+
+<nav class="navlinks" aria-label="Main navigation">
+<a href="#about">About</a>
+<a href="#experience">Experience</a>
+<a href="#projects">Projects</a>
+<a href="#skills">Skills</a>
+<a href="#education">Education</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</div>
+</header>
+
+<main id="home">
+
+<section class="hero">
+
+<div class="wrap hero-grid">
+
+<div class="reveal">
+
+<div class="eyebrow">
+Engineer in the making / Personal Portfolio
+</div>
+
+<h1>Vanishree B S<span>.</span></h1>
+
+<div class="role">
+Aspiring Software Engineer
+</div>
+
+<p>
+I'm an Information Science and Engineering student
+with a passion for software development, problem-solving
+and emerging technologies. I enjoy building practical
+applications, exploring new ideas and continuously
+expanding my technical knowledge.
+</p>
+
+<div class="signature">
+Curiosity is where my journey begins.
+</div>
+
+<div class="actions">
+
+<a class="btn gold" href="#projects">
+Explore my work ↗
+</a>
+
+<a class="btn outline"
+href="https://github.com/vanishreebs105-hue"
+target="_blank" rel="noopener noreferrer">
+GitHub profile ↗
+</a>
+
+</div>
+
+<div class="availability">
+<span class="dot"></span>
+Open to suitable internship and graduate opportunities
+</div>
+
+</div>
+
+<div class="avatar-stage">
+
+<div class="orbit"></div>
+<div class="orbit second"></div>
+
+<svg class="avatar"
+viewBox="0 0 300 360"
+xmlns="http://www.w3.org/2000/svg"
+role="img"
+aria-label="Fictional illustrated professional avatar">
+
+<defs>
+
+<linearGradient id="background" x2="1" y2="1">
+<stop stop-color="#f0e6d2"/>
+<stop offset="1" stop-color="#c5b193"/>
+</linearGradient>
+
+<linearGradient id="skin" x2="1" y2="1">
+<stop stop-color="#efbd9b"/>
+<stop offset="1" stop-color="#c88c6c"/>
+</linearGradient>
+
+<linearGradient id="hair" x2="1" y2="1">
+<stop stop-color="#23252d"/>
+<stop offset="1" stop-color="#3e3540"/>
+</linearGradient>
+
+<linearGradient id="blazer" x2="1" y2="1">
+<stop stop-color="#354e68"/>
+<stop offset="1" stop-color="#14283d"/>
+</linearGradient>
+
+<clipPath id="portraitClip">
+<rect x="8" y="8" width="284" height="344" rx="135"/>
+</clipPath>
+
+</defs>
+
+<rect x="8" y="8" width="284" height="344"
+rx="135" fill="url(#background)"/>
+
+<g clip-path="url(#portraitClip)">
+
+<circle cx="150" cy="145" r="112"
+fill="#f5ecdc" opacity=".65"/>
+
+<circle cx="150" cy="145" r="100"
+stroke="#bda47c" stroke-width="1" fill="none"/>
+
+<path d="M65 165
+Q33 54 108 43
+Q173 12 220 62
+Q252 91 230 195
+L250 267 H44Z"
+fill="url(#hair)"/>
+
+<path d="M123 187 H177
+L182 239 H118Z"
+fill="#c68b6c"/>
+
+<path d="M10 360
+Q15 278 59 250
+L119 223 L150 255 L181 223
+L243 250 Q288 277 295 360Z"
+fill="url(#blazer)"/>
+
+<path d="M119 223
+L150 255 L181 223
+L172 360 H128Z"
+fill="#fff9ef"/>
+
+<path d="M118 222
+L86 245 L66 290
+L103 301 L91 360
+H129 L150 255Z"
+fill="#496078"/>
+
+<path d="M182 222
+L214 245 L234 290
+L197 301 L209 360
+H171 L150 255Z"
+fill="#496078"/>
+
+<ellipse cx="85" cy="146"
+rx="12" ry="20" fill="#d99e7d"/>
+
+<ellipse cx="215" cy="146"
+rx="12" ry="20" fill="#d99e7d"/>
+
+<path d="M85 112
+Q86 57 150 54
+Q217 57 215 114
+L208 169
+Q196 208 150 220
+Q104 208 92 169Z"
+fill="url(#skin)"/>
+
+<path d="M79 125
+Q52 73 105 43
+Q179 10 223 68
+Q239 93 215 125
+Q178 105 149 70
+Q124 107 79 125Z"
+fill="url(#hair)"/>
+
+<path d="M90 94 Q110 60 146 54"
+stroke="#655260" stroke-width="3"
+fill="none" opacity=".7"/>
+
+<path d="M103 126 Q118 119 132 126
+M168 126 Q183 119 197 126"
+stroke="#503b32" stroke-width="3"
+stroke-linecap="round" fill="none"/>
+
+<g>
+<ellipse cx="119" cy="141" rx="5" ry="6" fill="#392b29"/>
+<ellipse cx="181" cy="141" rx="5" ry="6" fill="#392b29"/>
+<circle cx="120" cy="139" r="1.5" fill="white"/>
+<circle cx="182" cy="139" r="1.5" fill="white"/>
+
+<animateTransform attributeName="transform"
+type="scale"
+values="1 1;1 1;1 .1;1 1;1 1"
+keyTimes="0;.91;.93;.95;1"
+dur="7s" repeatCount="indefinite"
+additive="sum"
+calcMode="linear"/>
+</g>
+
+<path d="M150 143 L144 166 Q150 171 157 166"
+stroke="#b57860" stroke-width="2"
+fill="none" stroke-linecap="round"/>
+
+<ellipse cx="106" cy="167" rx="12" ry="6"
+fill="#d67e79" opacity=".22"/>
+
+<ellipse cx="194" cy="167" rx="12" ry="6"
+fill="#d67e79" opacity=".22"/>
+
+<path d="M135 185 Q150 192 165 185
+Q150 201 135 185Z"
+fill="#a45e60"/>
+
+<circle cx="86" cy="165" r="5" fill="#d6b783"/>
+<circle cx="214" cy="165" r="5" fill="#d6b783"/>
+
+<circle cx="86" cy="165" r="2" fill="#f7e8bc"/>
+<circle cx="214" cy="165" r="2" fill="#f7e8bc"/>
+
+<circle cx="180" cy="328" r="3" fill="#c6aa7e"/>
+
+<path d="M205 280 h16 v11 h-16z"
+fill="#d6b783" opacity=".8"/>
+
+</g>
+
+<rect x="8" y="8" width="284" height="344"
+rx="135" fill="none"
+stroke="#e5cda5" stroke-width="2"/>
+
+</svg>
+
+<div class="float-tag tag1">
+&lt;/&gt; Developer
+</div>
+
+<div class="float-tag tag2">
+✦ Problem Solver
+</div>
+
+<div class="float-tag tag3">
+↗ Always Learning
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<div class="wrap">
+
+<div class="overview">
+
+<div class="overview-item">
+<strong>Development</strong>
+<small>Building practical solutions</small>
+</div>
+
+<div class="overview-item">
+<strong>Innovation</strong>
+<small>Exploring ideas and technology</small>
+</div>
+
+<div class="overview-item">
+<strong>Engineering</strong>
+<small>Class of 2027</small>
+</div>
+
+</div>
+
+<section class="section" id="about">
+
+<div class="section-head">
+
+<div class="eyebrow">01 / Get to know me</div>
+
+<h2>Behind the code.</h2>
+
+<p>
+A little about who I am, what inspires me
+and how I approach technology.
+</p>
+
+</div>
+
+<div class="about-grid">
+
+<article class="panel">
+
+<h3>Hello, I'm Vanishree.</h3>
+
+<p>
+I am an Information Science and Engineering student
+at Don Bosco Institute of Technology, Bengaluru.
+I consider myself a curious, adaptable and enthusiastic
+learner who enjoys understanding how things work.
+</p>
+
+<p>
+My interests include software engineering, web
+development, machine learning and emerging technologies.
+Through academic projects and practical training,
+I have gained experience in developing applications
+and integrating different technical components.
+</p>
+
+<p>
+I believe learning goes beyond the classroom.
+Every challenge is an opportunity to improve,
+explore a new perspective and build something meaningful.
+</p>
+
+</article>
+
+<article class="panel">
+
+<h3>At a glance</h3>
+
+<div class="info">
+<span>Education</span>
+<b>B.E. Information Science</b>
+</div>
+
+<div class="info">
+<span>Institution</span>
+<b>Don Bosco Institute of Technology</b>
+</div>
+
+<div class="info">
+<span>Graduation</span>
+<b>2027</b>
+</div>
+
+<div class="info">
+<span>CGPA</span>
+<b>9.02 / 10</b>
+</div>
+
+<div class="info">
+<span>Location</span>
+<b>Bengaluru, India</b>
+</div>
+
+<div class="info">
+<span>Interests</span>
+<b>Software &amp; Emerging Tech</b>
+</div>
+
+</article>
+
+</div>
+
+</section>
+
+<section class="section" id="experience">
+
+<div class="section-head">
+
+<div class="eyebrow">02 / Professional experience</div>
+
+<h2>Learning through experience.</h2>
+
+<p>
+Connecting academic knowledge with practical
+software development.
+</p>
+
+</div>
+
+<article class="experience">
+
+<div class="exp-header">
+
+<div class="company-logo">CBA</div>
+
+<div>
+
+<h3>Software Developer Trainee</h3>
+
+<p>
+Commonwealth Bank of Australia (CBA)
+</p>
+
+<p style="font-size:12px">
+Apprenticeship · July 2026 – Present
+</p>
+
+</div>
+
+<span class="current">ONGOING</span>
+
+</div>
+
+<ul>
+
+<li>
+Working on software development tasks and
+strengthening practical programming skills.
+</li>
+
+<li>
+Developing React-based applications with
+database integration.
+</li>
+
+<li>
+Implementing, testing and debugging features
+using JavaScript, Node.js and MongoDB.
+</li>
+
+<li>
+Understanding application requirements,
+development workflows and problem-solving approaches.
+</li>
+
+</ul>
+
+<div class="tags">
+
+<span class="tag">React</span>
+<span class="tag">JavaScript</span>
+<span class="tag">Node.js</span>
+<span class="tag">MongoDB</span>
+<span class="tag">Software Testing</span>
+
+</div>
+
+</article>
+
+</section>
+
+<section class="section" id="projects">
+
+<div class="section-head">
+
+<div class="eyebrow">03 / Selected work</div>
+
+<h2>Ideas turned into applications.</h2>
+
+<p>
+An evolving collection of technical projects,
+practical solutions and creative experiments.
+Explore my applications and development journey.
+</p>
+
+</div>
+
+<div class="filters" id="filters">
+
+<button class="filter active" data-filter="All">
+All projects
+</button>
+
+<button class="filter" data-filter="Full Stack">
+Full Stack
+</button>
+
+<button class="filter" data-filter="AI & ML">
+AI & ML
+</button>
+
+<button class="filter" data-filter="Web Development">
+Web Development
+</button>
+
+<button class="filter" data-filter="Security">
+Security
+</button>
+
+<button class="filter" data-filter="Creative">
+Creative
+</button>
+
+</div>
+
+<div class="projects" id="projectGrid"></div>
+
+<div style="text-align:center;margin-top:25px">
+
+<a class="btn light"
+href="https://github.com/vanishreebs105-hue?tab=repositories"
+target="_blank" rel="noopener noreferrer">
+Explore all my repositories ↗
+</a>
+
+</div>
+
+</section>
+<section class="section" id="skills">
+
+<div class="section-head">
+
+<div class="eyebrow">04 / Technical toolkit</div>
+
+<h2>Skills I build with.</h2>
+
+<p>
+Technologies and concepts I have worked with
+through projects, coursework and practical training.
+</p>
+
+</div>
+
+<div class="skills-grid">
+
+<article class="skill">
+
+<h3>Programming Languages</h3>
+
+<div class="tags">
+<span class="tag">Java</span>
+<span class="tag">Python</span>
+<span class="tag">JavaScript</span>
+<span class="tag">SQL</span>
+</div>
+
+</article>
+
+<article class="skill">
+
+<h3>Frontend Development</h3>
+
+<div class="tags">
+<span class="tag">HTML5</span>
+<span class="tag">CSS3</span>
+<span class="tag">React</span>
+<span class="tag">Responsive Design</span>
+<span class="tag">DOM Manipulation</span>
+</div>
+
+</article>
+
+<article class="skill">
+
+<h3>Backend &amp; Database</h3>
+
+<div class="tags">
+<span class="tag">Node.js</span>
+<span class="tag">Express.js</span>
+<span class="tag">MongoDB</span>
+<span class="tag">SQL Databases</span>
+<span class="tag">REST APIs</span>
+</div>
+
+</article>
+
+<article class="skill">
+
+<h3>Artificial Intelligence</h3>
+
+<div class="tags">
+<span class="tag">Machine Learning</span>
+<span class="tag">Deep Learning Fundamentals</span>
+<span class="tag">Feature Engineering</span>
+<span class="tag">XGBoost</span>
+<span class="tag">Quantum-inspired ML</span>
+</div>
+
+</article>
+
+<article class="skill">
+
+<h3>Computer Science</h3>
+
+<div class="tags">
+<span class="tag">Data Structures</span>
+<span class="tag">Algorithms</span>
+<span class="tag">OOP</span>
+<span class="tag">DBMS</span>
+<span class="tag">Operating Systems</span>
+<span class="tag">Computer Networks</span>
+</div>
+
+</article>
+
+<article class="skill">
+
+<h3>Tools &amp; Deployment</h3>
+
+<div class="tags">
+<span class="tag">Git</span>
+<span class="tag">GitHub</span>
+<span class="tag">VS Code</span>
+<span class="tag">Docker</span>
+<span class="tag">Render</span>
+<span class="tag">Vercel</span>
+<span class="tag">GitHub Pages</span>
+<span class="tag">Selenium</span>
+</div>
+
+</article>
+
+</div>
+
+</section>
+
+<section class="section" id="education">
+
+<div class="section-head">
+
+<div class="eyebrow">05 / My journey</div>
+
+<h2>Education &amp; growth.</h2>
+
+<p>
+Every stage of my journey contributes to the
+developer I am becoming.
+</p>
+
+</div>
+
+<div class="panel">
+
+<div class="journey">
+
+<div class="journey-item">
+
+<small>Expected graduation · 2027</small>
+
+<h3>Bachelor of Engineering</h3>
+
+<p>Information Science and Engineering</p>
+
+<p>Don Bosco Institute of Technology, Bengaluru</p>
+
+<p>CGPA: 9.02 / 10</p>
+
+</div>
+
+<div class="journey-item">
+
+<small>Practical learning</small>
+
+<h3>Software Development Apprenticeship</h3>
+
+<p>
+Applying software engineering concepts
+through hands-on development and training.
+</p>
+
+</div>
+
+<div class="journey-item">
+
+<small>Academic &amp; independent projects</small>
+
+<h3>Building and deploying applications</h3>
+
+<p>
+Exploring full-stack development, artificial
+intelligence, security and interactive web experiences.
+</p>
+
+</div>
+
+<div class="journey-item">
+
+<small>Continuing journey</small>
+
+<h3>Learning beyond the curriculum</h3>
+
+<p>
+Developing technical knowledge, communication,
+adaptability and analytical thinking.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="learning">
+
+<div class="section-head">
+
+<div class="eyebrow">06 / Work in progress</div>
+
+<h2>Always exploring.</h2>
+
+<p>
+Learning is a continuous process.
+Here's what I'm currently focusing on.
+</p>
+
+</div>
+
+<div class="learning">
+
+<article>
+
+<h3>01. Software Engineering</h3>
+
+<p>
+Strengthening programming fundamentals,
+application architecture, debugging and
+problem-solving skills.
+</p>
+
+</article>
+
+<article>
+
+<h3>02. AI &amp; Emerging Technologies</h3>
+
+<p>
+Exploring machine learning, generative AI
+and their practical applications.
+</p>
+
+</article>
+
+<article>
+
+<h3>03. Professional Development</h3>
+
+<p>
+Improving communication, collaboration,
+technical understanding and the ability
+to adapt to new challenges.
+</p>
+
+</article>
+
+</div>
+
+</section>
+
+<section class="contact" id="contact">
+
+<div>
+
+<div class="eyebrow" style="color:#d6b783">
+07 / Let's connect
+</div>
+
+<h2>Great ideas begin with a conversation.</h2>
+
+<p>
+I'm interested in learning opportunities,
+meaningful collaborations and software development
+roles where I can contribute, grow and make
+a positive impact.
+</p>
+
+</div>
+
+<a class="btn gold"
+href="https://github.com/vanishreebs105-hue"
+target="_blank" rel="noopener noreferrer">
+Connect on GitHub ↗
+</a>
+
+</section>
+
+</div>
+
+</main>
+
+<footer>
+
+<div class="wrap">
+
+<span>
+© <span id="year"></span> Vanishree B S
+</span>
+
+<span>
+Curiosity · Creativity · Continuous Learning
+</span>
+
+<a href="#home">Back to top ↑</a>
+
+</div>
+
+</footer>
+
+<script>
+
+const github =
+'https://github.com/vanishreebs105-hue';
+
+const projects = [
+
+{
+name:'FakeGuard',
+category:'AI & ML',
+description:'A machine learning application for detecting fake Instagram accounts using feature engineering and quantum-inspired classification techniques.',
+skills:['Machine Learning','Python','XGBoost','Full Stack'],
+color:'#274b61',
+icon:'shield',
+live:'https://fakeguard-frontend-23rz.onrender.com'
+},
+
+{
+name:'SplitFlow',
+category:'Full Stack',
+description:'An expense management application designed to simplify shared expenses, group spending and expense splitting.',
+skills:['React','Node.js','MongoDB','REST API'],
+color:'#275e54',
+icon:'wallet',
+live:'https://splitflow-woad.vercel.app'
+},
+
+{
+name:'Security Vault',
+category:'Security',
+description:'A browser-based password generator and encrypted password vault designed to demonstrate secure password management.',
+skills:['JavaScript','Encryption','HTML','CSS'],
+color:'#33465e',
+icon:'lock',
+live:'https://vanishreebs105-hue.github.io/Security-Vault/',
+repo:github+'/Security-Vault'
+},
+
+{
+name:'VANI & CO.',
+category:'Web Development',
+description:'A responsive e-commerce experience featuring product discovery, category filters, wishlist, shopping cart and simulated checkout.',
+skills:['HTML','CSS','JavaScript','Local Storage'],
+color:'#214a39',
+icon:'bag',
+live:'https://vanishreebs105-hue.github.io/Ecommerce/',
+repo:github+'/Ecommerce'
+},
+
+{
+name:'My Job Portal',
+category:'Web Development',
+description:'An interactive career discovery platform with job search, filtering, saved opportunities and a demo application tracker.',
+skills:['JavaScript','HTML','CSS','Local Storage'],
+color:'#285783',
+icon:'briefcase',
+live:'https://vanishreebs105-hue.github.io/MyJobPortal/',
+repo:github+'/MyJobPortal'
+},
+
+{
+name:'Qubics',
+category:'Creative',
+description:'A Rubik’s Cube project exploring interactive problem-solving and logical thinking.',
+skills:['Algorithms','Problem Solving','Interactive Design'],
+color:'#63578a',
+icon:'cube',
+live:''
+},
+
+{
+name:'Heart Trail Animation',
+category:'Creative',
+description:'An interactive visual animation experiment exploring creative web design, motion and engaging user interactions.',
+skills:['JavaScript','CSS','Animation'],
+color:'#985775',
+icon:'heart',
+live:'https://vanishreebs105-hue.github.io/Heart-Animation/heart-trial-animation/',
+repo:github+'/Heart-Animation'
+}
+
+];
+
+const icons = {
+
+shield:
+'<path d="M12 3 21 7v7c0 5-9 8-9 8s-9-3-9-8V7Z"/><path d="m8 12 3 3 6-6"/>',
+
+wallet:
+'<rect x="3" y="5" width="18" height="15" rx="3"/><path d="M3 8V5l14-3v3M16 11h5v5h-5z"/><circle cx="17" cy="13.5" r=".5"/>',
+
+lock:
+'<rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V6a5 5 0 0 1 10 0v4"/><circle cx="12" cy="15" r="1"/><path d="M12 16v3"/>',
+
+bag:
+'<path d="M4 7h16l2 15H2Z"/><path d="M8 9V5a4 4 0 0 1 8 0v4"/>',
+
+briefcase:
+'<rect x="2" y="7" width="20" height="15" rx="2"/><path d="M8 7V3h8v4M2 13h20M10 13v3h4v-3"/>',
+
+cube:
+'<path d="m12 2 10 5v10l-10 5-10-5V7Z"/><path d="m2 7 10 5 10-5M12 12v10M7 4.5l10 5v10M2 12l10 5 10-5"/>',
+
+heart:
+'<path d="M12 21S2 14 2 8a5 5 0 0 1 10-1 5 5 0 0 1 10 1c0 6-10 13-10 13Z"/><path d="M2 12h5l2-4 4 8 2-4h7"/>'
+
+};
+
+function renderProjects(category='All'){
+
+const filtered = projects.filter(p=>
+
+category==='All' || p.category===category
+
+);
+
+document.getElementById('projectGrid').innerHTML =
+
+filtered.map(p=>`
+
+<article class="project">
+
+<div class="project-cover"
+style="background:${p.color}">
+
+<svg viewBox="0 0 24 24"
+stroke-linecap="round"
+stroke-linejoin="round"
+aria-hidden="true">
+
+${icons[p.icon]}
+
+</svg>
+
+${p.live
+? '<span class="status">LIVE DEMO</span>'
+: '<span class="status">PROJECT</span>'}
+
+</div>
+
+<div class="project-body">
+
+<div class="category">${p.category}</div>
+
+<h3>${p.name}</h3>
+
+<p>${p.description}</p>
+
+<div class="tags">
+
+${p.skills.map(s=>
+`<span class="tag">${s}</span>`
+).join('')}
+
+</div>
+
+<div class="project-links">
+
+${p.live?`
+
+<a class="btn"
+href="${p.live}"
+target="_blank"
+rel="noopener noreferrer">
+
+Live demo ↗
+
+</a>
+
+`:''}
+
+<a class="btn light"
+href="${p.repo || github+'?tab=repositories'}"
+target="_blank"
+rel="noopener noreferrer">
+
+${p.repo?'Source code':'GitHub projects'} ↗
+
+</a>
+
+</div>
+
+</div>
+
+</article>
+
+`).join('');
+
+}
+
+document.querySelectorAll('[data-filter]').forEach(button=>{
+
+button.addEventListener('click',()=>{
+
+document.querySelectorAll('[data-filter]').forEach(b=>{
+
+b.classList.remove('active');
+
+b.setAttribute('aria-pressed','false');
+
+});
+
+button.classList.add('active');
+
+button.setAttribute('aria-pressed','true');
+
+renderProjects(button.dataset.filter);
+
+});
+
+button.setAttribute(
+'aria-pressed',
+button.classList.contains('active')
+);
+
+});
+
+document.getElementById('year').textContent =
+new Date().getFullYear();
+
+renderProjects();
+
+</script>
+
+</body>
+</html>
