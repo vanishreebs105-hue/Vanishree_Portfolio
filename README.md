@@ -5,7 +5,7 @@
 
 <h4>ENGINEER · DEVELOPER · LIFELONG LEARNER</h4>
 
-<img src="https://img.shields.io/badge/PERSONAL_PORTFOLIO-LIVE-267451?style=flat-square">
+
 
 <br><br>
 
