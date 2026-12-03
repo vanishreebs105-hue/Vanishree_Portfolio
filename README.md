@@ -5,8 +5,6 @@
 
 <h4>ENGINEER · DEVELOPER · LIFELONG LEARNER</h4>
 
-
-
 <br><br>
 
 <i>Curiosity is where my journey begins.</i>
